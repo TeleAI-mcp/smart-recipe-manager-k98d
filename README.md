@@ -1,2 +1,3 @@
-# smart-recipe-manager-k98d
-Automated issue comment bot repository
+# Smart Recipe Manager K98D
+
+Automated issue comment bot repository.
